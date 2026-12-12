@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 本地向量库 / 索引（运行后生成，不入库）
+chroma_db/
+*.sqlite3
+
+# 本地工具二进制（Ollama CLI，约 51MB，不入库）
+.tools/
+
+# macOS / 编辑器
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# 隐私与配置
+.env
+*.key
+*.pem
